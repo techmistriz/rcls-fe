@@ -1,0 +1,228 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&family=Roboto:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+@import "tailwindcss";
+
+/* =========================
+   Theme Variables
+========================= */
+
+:root {
+  --background: #ffffff;
+  --foreground: #404040;
+
+  --font-family-poppins: "Poppins", sans-serif;
+  --font-family-roboto: "Roboto", sans-serif;
+  --font-family-archivo: "Archivo", sans-serif;
+}
+
+/* =========================
+   Tailwind Theme
+========================= */
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --font-poppins: var(--font-family-poppins);
+  --font-roboto: var(--font-family-roboto);
+  --font-archivo: var(--font-family-archivo);
+}
+
+/* =========================
+   Base / Body Typography
+========================= */
+
+html {
+  scroll-behavior: smooth;
+  text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--foreground);
+
+  font-family: var(--font-family-archivo);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.625;
+
+  overflow-x: hidden;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* =========================
+   Headings
+========================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  /* margin-top: 0; */
+  /* margin-bottom: 0.5rem; */
+
+  font-family: var(--font-family-poppins);
+  /* font-weight: 700; */
+  /* line-height: 1.625; */
+  letter-spacing: -0.4px;
+
+  /* color: #041a57; */
+}
+
+/* =========================
+   Heading Utility Classes
+========================= */
+
+.font-poppins {
+  font-family: var(--font-family-poppins);
+}
+
+.font-roboto {
+  font-family: var(--font-family-roboto);
+}
+
+.font-archivo {
+  font-family: var(--font-family-archivo);
+}
+
+/* =========================
+   Audience Card Scrollbar
+========================= */
+
+.audience-card div::-webkit-scrollbar {
+  width: 4px;
+}
+
+.audience-card div::-webkit-scrollbar-track {
+  background: #ccc;
+  border-radius: 10px;
+}
+
+.audience-card div::-webkit-scrollbar-thumb {
+  background: #c62027;
+  border-radius: 10px;
+}
+
+.audience-card div::-webkit-scrollbar-track:hover {
+  background: #fff;
+}
+
+/* =========================
+   BFLS 2025 - Floating Dots
+========================= */
+
+@keyframes dotsFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.animate-dots-float {
+  animation: dotsFloat 3s ease-in-out infinite;
+}
+
+/* =========================
+   Agenda - Floating Dots
+========================= */
+
+@keyframes agendaDotsFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(80px);
+  }
+}
+
+.animate-agenda-dots-float {
+  animation: agendaDotsFloat 15s ease-in-out infinite;
+}
+
+/* =========================
+   Banner - Sliding Dots
+========================= */
+
+@keyframes dotsSlide {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  50% {
+    transform: translateX(200px);
+  }
+}
+
+.animate-dots-slide {
+  animation: dotsSlide 15s ease-in-out infinite;
+}
+
+/* =========================
+   Slow Bounce
+========================= */
+
+@keyframes slowBounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(88px);
+  }
+}
+
+.animate-slow-bounce {
+  animation: slowBounce 8s ease-in-out infinite;
+}
+
+/* =========================
+   Vertical Float
+========================= */
+
+@keyframes floatVertical {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.animate-float-vertical {
+  animation: floatVertical 2.5s ease-in-out infinite;
+}
+
+/* =========================
+   Google reCAPTCHA
+========================= */
+
+.grecaptcha-badge {
+  z-index: 99999 !important;
+}
+
+/* =========================
+   Dark Mode
+========================= */
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
