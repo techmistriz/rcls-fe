@@ -27,7 +27,7 @@ export default function ContactCTA() {
       window.history.pushState(null, "", href);
     }
 
-    // Honour the target's own scroll-margin-top so it can clear the header
+    // Honour the target's own scroll-margin-top so it can  clear the header
     // plus anything that pokes out above it (e.g. plan tags).
     const offset =
       parseFloat(getComputedStyle(target).scrollMarginTop) || HEADER_HEIGHT;
