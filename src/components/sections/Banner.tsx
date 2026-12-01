@@ -72,6 +72,18 @@ export default function Banner() {
         ×
       </MouseParallax>
 
+      {/* Pulsing Circle (right side, above triangle) */}
+      <div className="absolute right-[18%] top-[28%] z-[2] h-[22px] w-[22px] opacity-60 max-lg:right-[6%] max-lg:top-[14%] max-lg:h-[64px] max-lg:w-[64px] max-md:right-[4%] max-md:top-[10%] max-md:h-[48px] max-md:w-[48px] max-sm:right-[2%] max-sm:top-[8%] max-sm:h-[40px] max-sm:w-[40px]">
+        <div className="animate-circle-breathe relative h-full w-full">
+          <Image
+            src="/images/circle-shape-light.png"
+            alt=""
+            fill
+            className="object-contain"
+          />
+        </div>
+      </div>
+
       {/* Rotating Triangle */}
       <div className="absolute bottom-[18%] right-[22%] z-[2] animate-spin opacity-30 [animation-duration:12s] max-lg:right-[6%] max-md:bottom-[12%] max-md:right-[4%] max-sm:bottom-[8%] max-sm:right-[2%]">
         <svg

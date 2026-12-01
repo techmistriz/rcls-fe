@@ -226,3 +226,23 @@ h6 {
     --foreground: #ededed;
   }
 }
+
+@keyframes circle-breathe {
+  0%,
+  100% {
+    transform: scale(0.7);
+  }
+  50% {
+    transform: scale(1.15);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-circle-breathe {
+    animation: none;
+  }
+}
+
+.animate-circle-breathe {
+  animation: circle-breathe 5s ease-in-out infinite;
+}
