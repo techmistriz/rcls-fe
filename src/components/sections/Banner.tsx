@@ -94,9 +94,11 @@ export default function Banner() {
       </div>
 
       {/* Content */}
-      <div className="relative z-10 mx-auto flex w-full max-w-[1170px] flex-col items-center px-2 text-center max-md:px-3">
-        {/* Main logo (contains title, edition, date & venue) */}
-        <div className="mb-2 flex w-full shrink-0 items-center justify-center">
+
+      {/* Content */}
+      <div className="relative z-10 mx-auto flex w-full max-w-[1170px] flex-col items-center justify-center px-2 text-center max-md:px-3">
+        {/* Main logo */}
+        <div className="flex w-full shrink-0 items-center justify-center">
           <Image
             src={BANNER_LOGO}
             alt={
@@ -110,64 +112,53 @@ export default function Banner() {
           />
         </div>
 
-        <div className="flex w-full shrink-0 flex-col items-center">
-          {/* Description */}
-          {!EVENT_CONFIG.registrationOpen && (
-            <div className="flex h-auto w-full shrink-0 items-center justify-center max-sm:mb-4">
-              {!loading && event && (
-                <p className="max-w-[720px] font-archivo text-[16px] font-normal leading-[1.65] text-white max-md:max-w-[650px] max-md:text-[15px] max-sm:max-w-[340px] max-sm:text-[16px] max-sm:leading-[1.7]">
-                  The 2026 Edition was a massive success and we now look forward
-                  to the 2027 Edition.
-                  <br />
-                  In case you wish to participate in the future editions, please
-                  get in touch with us.
-                </p>
-              )}
-            </div>
-          )}
-
-          {/* CTA Buttons */}
-          <div className="mt-8 flex w-full flex-col items-center justify-center gap-3 px-2 max-sm:mt-6 sm:flex-row sm:flex-wrap sm:gap-4 sm:px-0">
+        {/* Description */}
+        {!EVENT_CONFIG.registrationOpen && (
+          <div className="mt-2 flex min-h-[58px] w-full items-center justify-center max-sm:mb-4">
             {!loading && event && (
-              <>
-                {EVENT_CONFIG.registrationOpen && (
-                  <>
-                    <Link
-                      href="/#delegate-plans"
-                      onClick={(e) =>
-                        handleNavigationClick(e, "/#delegate-plans")
-                      }
-                      className={buttonClass}
-                    >
-                      <span>Register Now</span>
-                    </Link>
-
-                    <Link
-                      href="/#agenda"
-                      onClick={(e) => handleNavigationClick(e, "/#agenda")}
-                      className={buttonClass}
-                    >
-                      <span>Agenda</span>
-                    </Link>
-                  </>
-                )}
-
-                <Link
-                  href="/contact"
-                  onClick={(e) => handleNavigationClick(e, "/contact")}
-                  className={buttonClass}
-                >
-                  <span>Contact Us</span>
-                </Link>
-              </>
+              <p className="max-w-[720px] font-archivo text-[16px] font-normal leading-[1.65] text-white max-md:max-w-[650px] max-md:text-[15px] max-sm:max-w-[340px] max-sm:text-[16px] max-sm:leading-[1.7]">
+                The 2026 Edition was a massive success and we now look forward
+                to the 2027 Edition.
+                <br />
+                In case you wish to participate in the future editions, please
+                get in touch with us.
+              </p>
             )}
           </div>
+        )}
 
-          {/* Dots */}
-          <div className="dots-group mt-4 hidden translate-x-[8px] sm:translate-x-[12px] md:block md:translate-x-[55px]">
-            <DotsRow className="mt-4 max-md:mt-3 max-sm:mt-6" />
-            <DotsRow className="mt-3 max-sm:mt-2" />
-          </div>
+        {/* CTA Buttons */}
+        <div className="mt-8 flex w-full flex-col items-center justify-center gap-3 px-2 sm:flex-row sm:flex-wrap sm:gap-4 sm:px-0">
+          {!loading && event && EVENT_CONFIG.registrationOpen && (
+            <>
+              <Link
+                href="/#delegate-plans"
+                onClick={(e) => handleNavigationClick(e, "/#delegate-plans")}
+                className={buttonClass}
+              >
+                <span>Register Now</span>
+              </Link>
+
+              <Link
+                href="/#agenda"
+                onClick={(e) => handleNavigationClick(e, "/#agenda")}
+                className={buttonClass}
+              >
+                <span>Agenda</span>
+              </Link>
+            </>
+          )}
+
+          {/* Always visible */}
+          <Link href="/contact" className={buttonClass}>
+            <span>Contact Us</span>
+          </Link>
+        </div>
+
+        {/* Dots */}
+        <div className="dots-group mt-4 hidden translate-x-[8px] sm:translate-x-[12px] md:block md:translate-x-[55px]">
+          <DotsRow className="mt-4 max-md:mt-3 max-sm:mt-6" />
+          <DotsRow className="mt-3 max-sm:mt-2" />
         </div>
       </div>
     </section>
