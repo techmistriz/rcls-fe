@@ -8,37 +8,52 @@ import SiteLoader from "../components/layout/SiteLoader";
 import { Toaster } from "react-hot-toast";
 import type { Metadata } from "next";
 
-const summitTitle =
-  "The Lex Witness 9th Annual Banking & Finance Legal Summit 2026";
-
-const summitDescription = "20TH NOVEMBER 2026, TAJ SANTACRUZ, MUMBAI";
+const siteUrl = "https://rcls.in";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://bfls.in"),
+  metadataBase: new URL(siteUrl),
 
-  title: summitTitle,
-  description: summitDescription,
+  title: "The Lex Witness 12th Annual Real Estate & Construction Legal Summit",
+
+  description:
+    "Limited Seats Left! Register Now. 12th Annual Real Estate & Construction Legal Summit, 23rd May 2026, New Delhi.",
+
+  robots: {
+    index: true,
+    follow: true,
+  },
+
+  alternates: {
+    canonical: "/",
+  },
 
   openGraph: {
-    title: summitTitle,
-    description: summitDescription,
     type: "website",
-    url: "https://bfls.in/",
-    siteName: "The Lex Witness",
+    locale: "en_US",
+    url: siteUrl,
+    siteName: "The Lex Witness Summit",
+    title:
+      "The Lex Witness 12th Annual Real Estate & Construction Legal Summit",
+    description:
+      "Limited Seats Left! Register Now. Join the annual Real Estate & Construction Legal Summit.",
+
     images: [
       {
-        url: "https://bfls.in/og-image.jpeg",
+        url: "/og-image.jpeg",
         width: 1200,
         height: 630,
-        alt: summitTitle,
+        alt: "The Lex Witness Summit",
       },
     ],
   },
+
   twitter: {
     card: "summary_large_image",
-    title: summitTitle,
-    description: summitDescription,
-    images: ["https://bfls.in/og-image.jpeg"],
+    title:
+      "The Lex Witness 12th Annual Real Estate & Construction Legal Summit",
+    description:
+      "Join the Lex Witness Annual Real Estate & Construction Legal Summit.",
+    images: ["/og-image.jpeg"],
   },
 };
 
