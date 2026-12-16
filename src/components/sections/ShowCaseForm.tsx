@@ -207,7 +207,7 @@ export default function ShowCaseForm() {
               <p
                 role={status === "success" ? "status" : "alert"}
                 className={`text-center text-[14px] font-semibold ${
-                  status === "success" ? "text-green-600" : "text-red-600"
+                  status === "success" ? "text-green-600" : "text-[#C62027]"
                 }`}
               >
                 {statusMessage}
@@ -216,7 +216,7 @@ export default function ShowCaseForm() {
               fieldError && (
                 <p
                   role="alert"
-                  className="text-center text-[14px] font-semibold text-red-600"
+                  className="text-center text-[14px] font-semibold text-[#C62027]"
                 >
                   {fieldError}
                 </p>

@@ -50,7 +50,7 @@ export default function AboutSummit() {
                 Loans. Join In!
               </p>
 
-              <h2 className="mt-3 font-poppins text-[37px] font-bold leading-[1.1] tracking-[-0.5px] text-[#005C99] max-xl:text-[32px] max-md:text-[28px] max-sm:text-[26px]">
+              <h2 className="mt-3 font-poppins text-[37px] font-bold leading-[1.1] tracking-[-0.5px] text-[#00609c] max-xl:text-[32px] max-md:text-[28px] max-sm:text-[26px]">
                 A definitive gathering for leaders shaping the legal future of
                 India&rsquo;s RE, Infra &amp; Construction domain.
               </h2>

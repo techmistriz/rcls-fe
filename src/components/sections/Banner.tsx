@@ -7,7 +7,7 @@ import { useEvents } from "@/src/hooks/useEvents";
 import { EVENT_CONFIG } from "@/src/config/event";
 import Link from "next/link";
 
-const BANNER_BG = "#005C99";
+const BANNER_BG = "#00609c";
 const BANNER_LOGO = "/RCLS-Logo-2026.jpg";
 
 export default function Banner() {
@@ -45,7 +45,7 @@ export default function Banner() {
   };
 
   const buttonClass =
-    "group inline-flex h-[54px] w-full max-w-[200px] items-center justify-center gap-2 rounded-[6px] border border-transparent bg-[#CCA300] px-3 font-archivo text-[14px] font-bold uppercase text-white shadow-sm transition-all duration-300 hover:border-[#CCA300] hover:bg-white hover:text-[#CCA300] hover:shadow-lg sm:h-[60px] sm:w-auto sm:max-w-none sm:px-6 sm:text-[14px]";
+    "group inline-flex h-[54px] w-full max-w-[200px] items-center justify-center gap-2 rounded-[6px] border border-transparent bg-[#C62027] px-3 font-archivo text-[14px] font-bold uppercase text-white shadow-sm transition-all duration-300 hover:border-[#C62027] hover:bg-white hover:text-[#C62027] hover:shadow-lg sm:h-[60px] sm:w-auto sm:max-w-none sm:px-6 sm:text-[14px]";
 
   return (
     <section
@@ -76,7 +76,7 @@ export default function Banner() {
         />
 
         {/* Gradient overlay */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#e05540] via-[#8F4A9F]/90 to-[#005C99]/80" />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#e05540] via-[#8F4A9F]/90 to-[#00609c]/80" />
       </div>
 
       <MouseParallax

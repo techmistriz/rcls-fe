@@ -181,7 +181,7 @@ export default function EarlyBirdInterest() {
             <p
               role={status === "error" ? "alert" : "status"}
               className={`text-center text-[14px] font-semibold ${
-                status === "success" ? "text-green-600" : "text-red-600"
+                status === "success" ? "text-green-600" : "text-[#C62027]"
               }`}
             >
               {statusMessage}

@@ -204,7 +204,7 @@ export default function ContactUs() {
                 )}
 
                 {error && (
-                  <p className="mb-4 text-center text-sm font-medium text-red-600">
+                  <p className="mb-4 text-center text-sm font-medium text-[#C62027]">
                     {error}
                   </p>
                 )}

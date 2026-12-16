@@ -25,7 +25,7 @@ export default function AboutWitnessPage() {
               Why Lex Witness?
             </h2>
 
-            <div className="mx-auto mt-4 h-[3px] w-[120px] bg-[#C9060A]" />
+            <div className="mx-auto mt-4 h-[3px] w-[120px] bg-[#C62027]" />
           </div>
 
           <div className="mt-6 font-roboto text-[16px] leading-[1.65] text-[#7A7A7A]">
@@ -73,7 +73,7 @@ export default function AboutWitnessPage() {
               <br />
               Bhupinder Kaur | +91-9654155065 |{" "}
               <a
-                className="text-[#c9060a]"
+                className="text-[#C62027]"
                 href="mailto:bhupinder@witnesslive.in"
               >
                 bhupinder@witnesslive.in
@@ -81,7 +81,7 @@ export default function AboutWitnessPage() {
               <br />
               Neelima Maheshwari | +91-8800841600 |{" "}
               <a
-                className="text-[#c9060a]"
+                className="text-[#C62027]"
                 href="mailto:neelima.maheshwari@witnesslive.in"
               >
                 neelima.maheshwari@witnesslive.in
