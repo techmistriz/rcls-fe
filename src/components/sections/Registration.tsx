@@ -92,7 +92,7 @@ export default function Registration() {
                 />
               ))
             ) : error ? (
-              <div className="col-span-full py-10 text-center text-red-500">
+              <div className="col-span-full py-10 text-center text-[#C62027]">
                 {error}
               </div>
             ) : (
@@ -121,7 +121,7 @@ export default function Registration() {
                   )}
 
                   <div className="text-center">
-                    <h3 className="mt-5 min-h-[22px] text-[16px] font-semibold leading-[22px] text-[#ed1c24]">
+                    <h3 className="mt-5 min-h-[22px] text-[16px] font-semibold leading-[22px] text-[#C62027]">
                       {plan.title}
                     </h3>
 
@@ -143,7 +143,7 @@ export default function Registration() {
                       type="button"
                       onClick={() => handleBookNow(plan.id)}
                       disabled={addingPlanId === plan.id}
-                      className="min-w-[129px] cursor-pointer rounded-[4px] border border-[#f57c16] bg-transparent px-5 py-[13px] text-center text-[14px] font-bold text-[#f57c16] transition-all duration-300 hover:bg-[#f57c16] hover:text-white disabled:cursor-not-allowed disabled:opacity-50"
+                      className="min-w-[129px] cursor-pointer rounded-[4px] border border-[#C62027] bg-transparent px-5 py-[13px] text-center text-[14px] font-bold text-[#C62027] transition-all duration-300 hover:bg-[#C62027] hover:text-white disabled:cursor-not-allowed disabled:opacity-50"
                     >
                       {addingPlanId === plan.id ? "Adding..." : "Book Now"}
                     </button>

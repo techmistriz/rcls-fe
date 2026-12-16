@@ -54,7 +54,7 @@ export default function PastEditionsBanner() {
         {/* Right Arrow */}
 
         <div className="absolute right-0 top-[65px] hidden md:block">
-          <div className="h-0 w-0 border-y-[15px] border-y-transparent border-r-[16px] border-r-[#ff5b4d]" />
+          <div className="h-0 w-0 border-y-[15px] border-y-transparent border-r-[16px] border-r-[#C62027]" />
         </div>
 
         {/* Content */}
@@ -67,8 +67,8 @@ export default function PastEditionsBanner() {
               The Real Estate & Construction Legal Summit
             </p>
 
-            <h2 className="mx-auto  font-poppins text-[45px] sm:text[30px] font-bold sm:leading-[53.1px] tracking-[-1px] text-[#00609C]">
-              Here&apos;s a quick look at <br /> our previous editions.
+            <h2 className="mx-auto  font-poppins text-[22px] sm:text[30px] font-bold sm:leading-[53.1px] tracking-[-1px] text-[#00609C]">
+              Here&apos;s a quick look at our previous editions.
             </h2>
           </div>
 
