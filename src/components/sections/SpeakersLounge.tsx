@@ -240,13 +240,13 @@ export default function SpeakersLounge() {
               </p>
               <div className="mt-[10px] h-[3px] w-[64px] bg-[#C62027]" />
 
-              <h2 className="mt-5 text-[34px] font-extrabold leading-[1.12] text-[#566e99] sm:text-[40px] lg:text-[41px] font-poppins">
+              <h2 className="mt-5 text-[34px] font-extrabold leading-[1.12] text-[#00609C] sm:text-[40px] lg:text-[41px] font-poppins">
                 Join the
                 <br />
                 Speakers&rsquo; Lounge
               </h2>
 
-              <p className="mt-4 text-[22px] font-medium leading-tight text-[#566e99] sm:text-[24px] lg:text-[26px] font-poppins">
+              <p className="mt-4 text-[22px] font-medium leading-tight text-[#00609C] sm:text-[24px] lg:text-[26px] font-poppins">
                 Showcase Your Expertise
               </p>
             </div>
@@ -268,7 +268,7 @@ export default function SpeakersLounge() {
                   className={`flex h-[50px] w-[50px] shrink-0 items-center justify-center rounded-full ${
                     tone === "orange"
                       ? "bg-[#fdeee1] text-[#C62027]"
-                      : "bg-[#e6ebf4] text-[#566e99]"
+                      : "bg-[#e6ebf4] text-[#00609C]"
                   }`}
                 >
                   <Icon
@@ -277,7 +277,7 @@ export default function SpeakersLounge() {
                     strokeWidth={1.75}
                   />
                 </span>
-                <span className="whitespace-nowrap text-[16px] font-medium leading-[1.4] text-[#566e99] sm:text-[13px] lg:text-[14px] font-poppins">
+                <span className="whitespace-nowrap text-[16px] font-medium leading-[1.4] text-[#00609C] sm:text-[13px] lg:text-[14px] font-poppins">
                   {lines[0]}
                   <br />
                   {lines[1]}
@@ -289,7 +289,7 @@ export default function SpeakersLounge() {
 
         {/* Interest form */}
         <div className="rounded-[22px] bg-white px-6 py-8 shadow-[0_20px_50px_-25px_rgba(30,45,80,0.25)] sm:px-9 lg:py-9">
-          <h3 className="text-[30px] font-extrabold leading-tight text-[#566e99] sm:text-[34px] font-poppins">
+          <h3 className="text-[30px] font-extrabold leading-tight text-[#00609C] sm:text-[34px] font-poppins">
             I&apos;m Interested!
           </h3>
           <div className="mt-[10px] h-[3px] w-[64px] bg-[#C62027]" />

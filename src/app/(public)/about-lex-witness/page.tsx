@@ -15,13 +15,13 @@ export default function AboutWitnessPage() {
       />
 
       <section className=" w-full bg-white">
-        <div className="mx-auto max-w-[1155px] px-5 pb-16 pt-4">
+        <div className="mx-auto max-w-[1155px] px-5 pb-16 pt-14">
           <div className="text-center">
             <p className="text-[30px] font-semibold leading-[1.2] text-[#C62027]">
               Your Witness Please
             </p>
 
-            <h2 className="mt-3 font-poppins text-[44px] font-bold leading-[1.15] text-[#48688f]">
+            <h2 className="mt-3 font-poppins text-[44px] font-bold leading-[1.15] text-[#00609C]">
               Why Lex Witness?
             </h2>
 

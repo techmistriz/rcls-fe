@@ -71,11 +71,10 @@ export default function ContactCTA() {
           </h2>
 
           <p className="mx-auto mt-[35px] max-w-[1100px] text-[20px] font-medium leading-[1.65] text-white sm:text-[16px] lg:text-[20px]">
-            Whether you&apos;re a legal advisor specializing in the nuances of
-            BFSI regulations, or you&apos;re at the helm of legal, risk,
-            compliance, and data privacy for corporations within banking,
-            financial services, insurance, or fintech, this summit promises
-            invaluable insights and networking opportunities.
+            Whether you are a legal advisor to various corporates in the real
+            estate, infrastructure and construction domain or you are heading
+            legal, risk, compliance, funding mandates, this summit has a lot to
+            offer.
           </p>
           <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-5 uppercase">
             {/* Register / Summit Gallery */}

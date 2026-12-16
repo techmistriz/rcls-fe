@@ -64,11 +64,11 @@ export default function PastEditionsBanner() {
 
           <div className="mb-15 text-center">
             <p className="mb-4 font-poppins text-[32px] font-semibold leading-tight text-[#C62027] md:text-[32px]">
-              The Lex Witness Banking &amp; Finance Legal Summit
+              The Real Estate & Construction Legal Summit
             </p>
 
-            <h2 className="mx-auto  font-poppins text-[22px] sm:text[30px] font-bold sm:leading-[53.1px] tracking-[-1px] text-[#566a8f]">
-              Here&apos;s a quick look at our previous editions.
+            <h2 className="mx-auto  font-poppins text-[45px] sm:text[30px] font-bold sm:leading-[53.1px] tracking-[-1px] text-[#00609C]">
+              Here&apos;s a quick look at <br /> our previous editions.
             </h2>
           </div>
 
