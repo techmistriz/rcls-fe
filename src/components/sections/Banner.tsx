@@ -13,22 +13,6 @@ const BANNER_LOGO = "/RCLS-Logo-2026.jpg";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
-const fadeUp = {
-  hidden: { opacity: 0, y: 40 },
-  visible: (delay: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.7, ease: EASE, delay },
-  }),
-};
-
-const buttonsContainer = {
-  hidden: {},
-  visible: {
-    transition: { staggerChildren: 0.12, delayChildren: 0.45 },
-  },
-};
-
 const buttonItem = {
   hidden: { opacity: 0, y: 40 },
   visible: {
@@ -165,76 +149,89 @@ export default function Banner() {
           />
         </div>
 
-        {/* Description */}
-        {!EVENT_CONFIG.registrationOpen && (
-          // max-sm:min-h reserves space on mobile so the buttons don't jump
-          // when the text appears after the data loads.
-          <div className="mt-2 flex min-h-[58px] w-full items-center justify-center max-sm:mb-2 max-sm:min-h-[165px]">
-            {!loading && event && (
-              <motion.p
-                variants={fadeUp}
-                custom={0.2}
-                initial="hidden"
-                animate="visible"
-                className="max-w-[720px] font-archivo text-[16px] font-normal leading-[1.65] text-white max-md:max-w-[650px] max-md:text-[15px] max-sm:max-w-[340px] max-sm:text-[16px] max-sm:leading-[1.7]"
-              >
-                The 2026 Edition was a massive success and we now look forward
-                to the 2027 Edition.
-                <br />
-                In case you wish to participate in the future editions, please
-                get in touch with us.
-              </motion.p>
-            )}
-          </div>
-        )}
-
-        {/* CTA Buttons */}
-        <motion.div
-          variants={buttonsContainer}
-          initial="hidden"
-          animate="visible"
-          className="mt-8 flex w-full flex-col items-center justify-center gap-3 px-2 max-sm:mt-4 max-sm:px-0 sm:flex-row sm:flex-wrap sm:gap-4 sm:px-0"
-        >
-          {!loading && event && EVENT_CONFIG.registrationOpen && (
-            <>
-              <motion.div
-                variants={buttonItem}
-                className="flex w-full justify-center sm:w-auto"
-              >
-                <Link
-                  href="/#delegate-plans"
-                  onClick={(e) => handleNavigationClick(e, "/#delegate-plans")}
-                  className={buttonClass}
+        {/* Description + CTA Buttons */}
+        <div className="flex w-full flex-col items-center">
+          {/* Description */}
+          {!EVENT_CONFIG.registrationOpen && (
+            <div className="mt-2 flex min-h-[58px] w-full items-center justify-center max-sm:mb-2 max-sm:min-h-[165px]">
+              {!loading && event && (
+                <motion.p
+                  initial={{ opacity: 0, y: 40 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{
+                    duration: 0.7,
+                    ease: EASE,
+                    delay: 0.2,
+                  }}
+                  className="max-w-[720px] font-archivo text-[16px] font-normal leading-[1.65] text-white max-md:max-w-[650px] max-md:text-[15px] max-sm:max-w-[340px] max-sm:text-[16px] max-sm:leading-[1.7]"
                 >
-                  <span>Register Now</span>
-                </Link>
-              </motion.div>
-
-              <motion.div
-                variants={buttonItem}
-                className="flex w-full justify-center sm:w-auto"
-              >
-                <Link
-                  href="/#agenda"
-                  onClick={(e) => handleNavigationClick(e, "/#agenda")}
-                  className={buttonClass}
-                >
-                  <span>Agenda</span>
-                </Link>
-              </motion.div>
-            </>
+                  The 2026 Edition was a massive success and we now look forward
+                  to the 2027 Edition.
+                  <br />
+                  In case you wish to participate in the future editions, please
+                  get in touch with us.
+                </motion.p>
+              )}
+            </div>
           )}
 
-          {/* Always visible */}
+          {/* CTA Buttons */}
           <motion.div
-            variants={buttonItem}
-            className="flex w-full justify-center sm:w-auto"
+            variants={{
+              hidden: {},
+              visible: {
+                transition: {
+                  staggerChildren: 0.15,
+                  delayChildren: EVENT_CONFIG.registrationOpen ? 0.2 : 0.6,
+                },
+              },
+            }}
+            initial="hidden"
+            animate="visible"
+            className="mt-8 flex w-full flex-col items-center justify-center gap-3 px-2 max-sm:mt-4 max-sm:px-0 sm:flex-row sm:flex-wrap sm:gap-4 sm:px-0"
           >
-            <Link href="/contact" className={buttonClass}>
-              <span>Contact Us</span>
-            </Link>
+            {!loading && event && EVENT_CONFIG.registrationOpen && (
+              <>
+                <motion.div
+                  variants={buttonItem}
+                  className="flex w-full justify-center sm:w-auto"
+                >
+                  <Link
+                    href="/#delegate-plans"
+                    onClick={(e) =>
+                      handleNavigationClick(e, "/#delegate-plans")
+                    }
+                    className={buttonClass}
+                  >
+                    <span>Register Now</span>
+                  </Link>
+                </motion.div>
+
+                <motion.div
+                  variants={buttonItem}
+                  className="flex w-full justify-center sm:w-auto"
+                >
+                  <Link
+                    href="/#agenda"
+                    onClick={(e) => handleNavigationClick(e, "/#agenda")}
+                    className={buttonClass}
+                  >
+                    <span>Agenda</span>
+                  </Link>
+                </motion.div>
+              </>
+            )}
+
+            <motion.div
+              variants={buttonItem}
+              className="flex w-full justify-center sm:w-auto"
+            >
+              <Link href="/contact" className={buttonClass}>
+                <span>Contact Us</span>
+              </Link>
+            </motion.div>
           </motion.div>
-        </motion.div>
+        </div>
 
         {/* Dots */}
         <div className="dots-group mt-4 hidden translate-x-[8px] sm:translate-x-[12px] md:block md:translate-x-[55px]">
