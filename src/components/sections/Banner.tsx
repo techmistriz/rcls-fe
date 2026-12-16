@@ -52,6 +52,20 @@ export default function Banner() {
       style={{ backgroundColor: BANNER_BG }}
       className="relative mt-[88px] flex min-h-[560px] w-full items-center justify-center overflow-hidden max-lg:min-h-[540px] max-md:min-h-[600px] max-md:py-[40px] max-sm:min-h-[620px] max-sm:py-[32px]"
     >
+      {/* Corner Blob */}
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 312 300"
+        xmlns="http://www.w3.org/2000/svg"
+        className="pointer-events-none absolute left-0 top-0 z-[2] h-auto w-[312px] min-[768px]:max-[1499px]:w-[260px] max-lg:w-[220px] max-md:hidden"
+      >
+        <path
+          d="M0,0 H312 C285,45 230,78 180,80 C140,82 108,95 108,140 C108,210 70,290 0,300 Z"
+          fill="white"
+          fillOpacity="0.05"
+        />
+      </svg>
+
       {/* Circle */}
       <div className="absolute left-[12.3%] top-[-1%] z-[1] h-[218px] w-[218px] overflow-hidden rounded-full opacity-[0.6] min-[768px]:max-[1499px]:left-[9.3%] max-lg:top-[5%] max-md:left-[40px] max-md:top-[4%] max-md:h-[150px] max-md:w-[150px] max-sm:left-[-55px] max-sm:top-[3%] max-sm:h-[130px] max-sm:w-[130px]">
         <Image

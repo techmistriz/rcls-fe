@@ -46,7 +46,7 @@ export default function AudienceStats() {
         </p>
 
         {/* Heading */}
-        <h2 className="mt-2 w-full max-w-[760px] text-center font-poppins text-[23px] font-extrabold leading-[1.25] text-[#566e99] sm:mt-3 sm:text-[37px] sm:leading-[1.15] lg:text-[45px]">
+        <h2 className="mt-2 w-full max-w-[760px] text-center font-poppins text-[23px] font-extrabold leading-[1.25] text-[#00609C] sm:mt-3 sm:text-[37px] sm:leading-[1.15] lg:text-[45px]">
           Varied Industry Audience
           <br />
           with Even More Intense
